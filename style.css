@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: rgb(73, 72, 72);
+}
+
+.nav{
+    padding: 0%;
+    background-color: black;
+    height: 35px;
+
+}
+
+.menu{
+    display: flex;
+    gap: 3rem;
+    justify-content: center;
+    list-style: none;
+    
+}
